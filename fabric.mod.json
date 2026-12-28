@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "townscan",
+  "version": "1.0",
+  "name": "TownScan",
+  "environment": "client",
+  "entrypoints": { "client": ["TownScan"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.3", "fabric-api": "*" }
+}
